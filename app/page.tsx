@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
-export default function Home() {
-  return <Button>CLick me</Button>;
+  const Home =()=> {
+  return <><Button>CLick me</Button></>;
 }
+
+export default Home;
